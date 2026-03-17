@@ -1,0 +1,14 @@
+.inactive-link {
+  color: #9ca3af;
+}
+
+.inactive-link:hover {
+  background-color: #374151;
+  color: #ffffff;
+}
+
+/* active */
+.active-link {
+  background-color: #16a34a;
+  color: #ffffff;
+}
